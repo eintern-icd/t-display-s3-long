@@ -4,6 +4,33 @@
   "libraries": {
     "manager": [],
     "managerResolved": [],
-    "git": []
+    "git": [
+      {
+        "name": "lvgl",
+        "url": "https://github.com/Xinyuan-LilyGO/T-Display-S3-Long",
+        "commit": "3deece89098f25e7d155e41e4e0f5dd8b368ab02",
+        "contentSha256": "8c337846c67bd45826a3c1022aa0aef4353e4c8e486715f1363b75fc5db16bce",
+        "subpath": "lib/lvgl",
+        "scope": "shared"
+      },
+      {
+        "name": "hyn_driver_for_esp32",
+        "url": "https://github.com/Xinyuan-LilyGO/T-Display-S3-Long",
+        "commit": "3deece89098f25e7d155e41e4e0f5dd8b368ab02",
+        "contentSha256": "f667d5e3e7bf6e21f8c49e6a31593caad832e3b1bbed9fb624a9ae33f9f718b3",
+        "subpath": "lib/hyn_driver_for_esp32",
+        "scope": "shared",
+        "format": "legacy"
+      },
+      {
+        "name": "tdisplay_lib",
+        "url": "https://github.com/Xinyuan-LilyGO/T-Display-S3-Long",
+        "commit": "3deece89098f25e7d155e41e4e0f5dd8b368ab02",
+        "contentSha256": "5f31493acf94827b74f75050bf89b8a9483cc8fac9478ab6e91ecb3d4ffa2b9c",
+        "subpath": "lib",
+        "scope": "shared",
+        "format": "legacy"
+      }
+    ]
   }
 }

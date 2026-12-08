@@ -3,13 +3,33 @@
   "name": "T-Display-S3-Long",
   "target": {
     "framework": "arduino",
-    "board": "esp32:esp32:esp32",
-    "options": {}
+    "board": "esp32:esp32:esp32s3",
+    "options": {
+      "CDCOnBoot": "cdc",
+      "CPUFreq": "240",
+      "DebugLevel": "none",
+      "DFUOnBoot": "default",
+      "EraseFlash": "none",
+      "EventsCore": "1",
+      "FlashMode": "qio",
+      "FlashSize": "16M",
+      "JTAGAdapter": "default",
+      "LoopCore": "1",
+      "MSCOnBoot": "default",
+      "PartitionScheme": "huge_app",
+      "PSRAM": "opi",
+      "UploadMode": "default",
+      "UploadSpeed": "921600",
+      "USBMode": "hwcdc",
+      "ZigbeeMode": "default"
+    }
   },
-  "serial": null,
+  "serial": {
+    "baudRate": 115200
+  },
   "build": {
     "properties": []
   },
   "createdAt": "2026-12-07T12:34:35.929Z",
-  "updatedAt": "2026-12-07T12:34:35.929Z"
+  "updatedAt": "2026-12-08T07:41:01.751Z"
 }
