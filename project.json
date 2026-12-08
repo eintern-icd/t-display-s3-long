@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "name": "T-Display-S3-Long",
+  "target": {
+    "framework": "arduino",
+    "board": "esp32:esp32:esp32",
+    "options": {}
+  },
+  "serial": null,
+  "build": {
+    "properties": []
+  },
+  "createdAt": "2026-12-07T12:34:35.929Z",
+  "updatedAt": "2026-12-07T12:34:35.929Z"
+}
